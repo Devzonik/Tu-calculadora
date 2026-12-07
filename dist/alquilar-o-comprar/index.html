@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Rent vs Buy Calculator: ¿alquilar o comprar casa?</title>
+<meta name="description" content="Rent vs buy calculator en español: compara alquilar o comprar vivienda con hipoteca, gastos, revalorización e inversión del ahorro, año por año.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Tu Calculadora">
+<meta property="og:title" content="Rent vs Buy Calculator: ¿alquilar o comprar casa?">
+<meta property="og:description" content="Rent vs buy calculator en español: compara alquilar o comprar vivienda con hipoteca, gastos, revalorización e inversión del ahorro, año por año.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#13203a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/style.css?v=c7bd2306">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Rent vs buy calculator: ¿es mejor alquilar o comprar?", "description": "Rent vs buy calculator en español: compara alquilar o comprar vivienda con hipoteca, gastos, revalorización e inversión del ahorro, año por año.", "inLanguage": "es", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "dateModified": "2026-12-08"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio"}, {"@type": "ListItem", "position": 2, "name": "Finanzas"}, {"@type": "ListItem", "position": 3, "name": "Alquilar o comprar (rent vs buy)"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es tirar el dinero pagar un alquiler?", "acceptedAnswer": {"@type": "Answer", "text": "No necesariamente. Comprar también tiene costes que no se recuperan: intereses, impuestos, comunidad y mantenimiento. Lo que importa es comparar el patrimonio final."}}, {"@type": "Question", "name": "¿A partir de cuántos años compensa comprar?", "acceptedAnswer": {"@type": "Answer", "text": "Depende de precios, alquiler, interés y revalorización. La calculadora muestra el año de empate con tus datos."}}, {"@type": "Question", "name": "¿Qué revalorización debo poner?", "acceptedAnswer": {"@type": "Answer", "text": "Prueba con valores prudentes, entre 0 % y 3 %, y observa cuánto cambia la conclusión."}}, {"@type": "Question", "name": "¿Qué es la rentabilidad de los ahorros?", "acceptedAnswer": {"@type": "Answer", "text": "Es lo que esperas ganar al año si inviertes la entrada y la diferencia mensual en lugar de ponerla en la vivienda."}}, {"@type": "Question", "name": "¿Cuánto dinero necesito para comprar?", "acceptedAnswer": {"@type": "Answer", "text": "Normalmente la entrada más los impuestos y gastos, es decir, alrededor del 30 % del precio en una compra con hipoteca del 80 %."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><b aria-hidden="true">=</b>Tu Calculadora</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav id="nav" aria-label="Principal"><ul><li><a href="/impuestos/">Impuestos</a></li><li><a href="/finanzas/">Finanzas</a></li><li><a href="/calcular-imc/">IMC</a></li><li><a href="/calculadora-volumen/">Volumen</a></li></ul></nav>
+</div></header>
+<main id="contenido" class="wrap">
+<nav class="crumbs" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/finanzas/">Finanzas</a></li><li aria-current="page">Alquilar o comprar (rent vs buy)</li></ol></nav>
+<h1>Rent vs buy calculator: ¿es mejor alquilar o comprar?</h1>
+<p class="lead">Compara el patrimonio que tendrías comprando una vivienda o alquilando e invirtiendo la diferencia.</p>
+<div class="layout"><div>
+<form id="calc" class="calc" novalidate>
+<div class="calc-in"><fieldset class="group"><legend>Comprar</legend><div class="field" id="price-wrap"><label for="price" id="price-label">Precio de la vivienda</label><div class="control"><input id="price" type="text" inputmode="decimal" autocomplete="off" value="220000"><span class="suffix" aria-hidden="true">€</span></div></div><div class="field" id="downPct-wrap"><label for="downPct" id="downPct-label">Entrada</label><div class="control"><input id="downPct" type="text" inputmode="decimal" autocomplete="off" value="20"><span class="suffix" aria-hidden="true">%</span></div></div><div class="field" id="rate-wrap"><label for="rate" id="rate-label">Interés de la hipoteca</label><div class="control"><input id="rate" type="text" inputmode="decimal" autocomplete="off" value="3"><span class="suffix" aria-hidden="true">%</span></div></div><div class="field" id="loanYears-wrap"><label for="loanYears" id="loanYears-label">Plazo de la hipoteca</label><div class="control"><input id="loanYears" type="text" inputmode="decimal" autocomplete="off" value="30"><span class="suffix" aria-hidden="true">años</span></div></div><div class="field" id="buyCostPct-wrap"><label for="buyCostPct" id="buyCostPct-label">Impuestos y gastos de compra</label><div class="control"><input id="buyCostPct" type="text" inputmode="decimal" autocomplete="off" value="11"><span class="suffix" aria-hidden="true">%</span></div></div><div class="field" id="ownerPct-wrap"><label for="ownerPct" id="ownerPct-label">Gastos anuales de propietario</label><div class="control"><input id="ownerPct" type="text" inputmode="decimal" autocomplete="off" value="1,5"><span class="suffix" aria-hidden="true">%</span></div><small>IBI, comunidad, seguro y mantenimiento, sobre el valor de la casa</small></div></fieldset><fieldset class="group"><legend>Alquilar</legend><div class="field" id="rent-wrap"><label for="rent" id="rent-label">Alquiler mensual</label><div class="control"><input id="rent" type="text" inputmode="decimal" autocomplete="off" value="950"><span class="suffix" aria-hidden="true">€</span></div></div><div class="field" id="rentUpPct-wrap"><label for="rentUpPct" id="rentUpPct-label">Subida anual del alquiler</label><div class="control"><input id="rentUpPct" type="text" inputmode="decimal" autocomplete="off" value="2,5"><span class="suffix" aria-hidden="true">%</span></div></div></fieldset><fieldset class="group"><legend>Supuestos</legend><div class="field" id="horizon-wrap"><label for="horizon" id="horizon-label">Años que vivirás allí</label><div class="control"><input id="horizon" type="text" inputmode="decimal" autocomplete="off" value="10"><span class="suffix" aria-hidden="true">años</span></div></div><div class="field" id="growthPct-wrap"><label for="growthPct" id="growthPct-label">Revalorización anual de la vivienda</label><div class="control"><input id="growthPct" type="text" inputmode="decimal" autocomplete="off" value="2"><span class="suffix" aria-hidden="true">%</span></div></div><div class="field" id="returnPct-wrap"><label for="returnPct" id="returnPct-label">Rentabilidad anual de tus ahorros</label><div class="control"><input id="returnPct" type="text" inputmode="decimal" autocomplete="off" value="4"><span class="suffix" aria-hidden="true">%</span></div></div><div class="field" id="sellCostPct-wrap"><label for="sellCostPct" id="sellCostPct-label">Gastos al vender</label><div class="control"><input id="sellCostPct" type="text" inputmode="decimal" autocomplete="off" value="4"><span class="suffix" aria-hidden="true">%</span></div></div></fieldset><p id="calc-error" class="error" role="alert" hidden></p><button type="submit" class="btn">Comparar</button></div>
+<div class="calc-out" id="results">
+<div class="screen" aria-live="polite"><span class="screen-label" id="main-label">Resultado</span><output class="screen-value" id="main">–</output><span class="screen-sub" id="sub"></span></div>
+<dl class="receipt"><div class="line"><dt>Cuota de la hipoteca</dt><dd id="mortgage">–</dd></div><div class="line"><dt>Dinero inicial para comprar</dt><dd id="upfront">–</dd></div><div class="line"><dt>Patrimonio si compras</dt><dd id="buy">–</dd></div><div class="line"><dt>Patrimonio si alquilas</dt><dd id="rentw">–</dd></div><div class="line"><dt>Comprar empata en el</dt><dd id="be">–</dd></div></dl>
+</div>
+</form>
+<noscript><p class="note">Activa JavaScript para usar la calculadora.</p></noscript><details class="data"><summary>Ver evolución año por año</summary><div class="table-wrap"><table><thead><tr><th scope="col">Año</th><th scope="col">Comprando</th><th scope="col">Alquilando</th></tr></thead><tbody id="years"></tbody></table></div></details>
+<article class="prose">
+
+<h2>Qué compara la rent vs buy calculator</h2>
+<p>Comparar solo la cuota de la hipoteca con el alquiler da una respuesta engañosa. Esta herramienta calcula el <strong>patrimonio neto</strong> al final del periodo en dos escenarios:</p>
+<ul>
+<li><strong>Comprar:</strong> valor de la vivienda, menos gastos de venta y deuda pendiente.</li>
+<li><strong>Alquilar:</strong> el dinero de la entrada y los gastos de compra invertido desde el primer día.</li>
+</ul>
+<p>Cada mes, quien paga menos invierte la diferencia. Así ambos escenarios gastan lo mismo y la comparación es justa.</p>
+<h2>Gastos de comprar una vivienda en España</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Concepto</th><th scope="col">Referencia orientativa</th></tr></thead><tbody><tr><td>Entrada</td><td>Suele pedirse al menos el 20 % del precio</td></tr><tr><td>Vivienda de segunda mano</td><td>ITP, entre el 4 % y el 13 % según comunidad y situación</td></tr><tr><td>Vivienda nueva</td><td>10 % de IVA más Actos Jurídicos Documentados</td></tr><tr><td>Notaría, registro y gestoría</td><td>Alrededor del 1 % al 2 %</td></tr><tr><td>Gastos anuales</td><td>IBI, comunidad, seguro de hogar y mantenimiento</td></tr></tbody></table></div>
+<p>Comprueba el tipo de ITP de tu comunidad antes de decidir. Para una vivienda nueva puedes <a href="/calcular-iva/">calcular el IVA</a> sobre el precio.</p>
+<h2>Cuándo suele convenir comprar</h2>
+<ul>
+<li>Vas a quedarte muchos años: los gastos de compra y venta se reparten.</li>
+<li>El alquiler en tu zona es alto en relación con el precio de venta.</li>
+<li>Tienes ahorro para la entrada sin quedarte sin colchón de emergencia.</li>
+</ul>
+<h2>Cuándo suele convenir alquilar</h2>
+<ul>
+<li>Puedes cambiar de ciudad o de trabajo en pocos años.</li>
+<li>El precio de venta es muy alto comparado con el alquiler.</li>
+<li>Puedes invertir de forma constante lo que no gastas en la compra.</li>
+</ul>
+<h2>Límites del cálculo</h2>
+<p>El resultado depende mucho de la revalorización y de la rentabilidad que supongas, y nadie puede garantizarlas. No se incluyen impuestos sobre ganancias, deducciones ni cambios del tipo de interés. Prueba varios escenarios, incluido uno pesimista.</p>
+<p>Para ver el detalle de los intereses de la hipoteca usa la <a href="/calculadora-prestamos/">loan calculator</a>, y revisa tu capacidad de pago con el <a href="/calculo-irpf-2026/">cálculo del sueldo neto 2026</a>.</p>
+
+
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary><h3>¿Es tirar el dinero pagar un alquiler?</h3></summary><p>No necesariamente. Comprar también tiene costes que no se recuperan: intereses, impuestos, comunidad y mantenimiento. Lo que importa es comparar el patrimonio final.</p></details><details><summary><h3>¿A partir de cuántos años compensa comprar?</h3></summary><p>Depende de precios, alquiler, interés y revalorización. La calculadora muestra el año de empate con tus datos.</p></details><details><summary><h3>¿Qué revalorización debo poner?</h3></summary><p>Prueba con valores prudentes, entre 0 % y 3 %, y observa cuánto cambia la conclusión.</p></details><details><summary><h3>¿Qué es la rentabilidad de los ahorros?</h3></summary><p>Es lo que esperas ganar al año si inviertes la entrada y la diferencia mensual en lugar de ponerla en la vivienda.</p></details><details><summary><h3>¿Cuánto dinero necesito para comprar?</h3></summary><p>Normalmente la entrada más los impuestos y gastos, es decir, alrededor del 30 % del precio en una compra con hipoteca del 80 %.</p></details></section>
+<h2>Fuentes</h2><ul><li><a href="https://clientebancario.bde.es/" rel="noopener">Banco de España: Cliente bancario</a></li></ul>
+<p class="meta">Actualizado el <time datetime="2026-12-08">8 de diciembre de 2026</time>. Consulta nuestra <a href="/metodologia/">metodología</a>.</p>
+</article>
+<section class="related"><h2>Calculadoras relacionadas</h2><ul><li><a href="/calculadora-prestamos/">Loan calculator: cuota de la hipoteca</a></li><li><a href="/calculo-irpf-2026/">Sueldo neto con IRPF 2026</a></li><li><a href="/calculadora-volumen/">Calculadora de volumen para tu mudanza</a></li></ul></section>
+</div>
+<aside class="side"><nav aria-label="Todas las calculadoras"><h2>Todas las calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/" aria-current=page>Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></nav></aside>
+</div>
+</main>
+<footer><div class="wrap cols">
+<div><h2>Tu Calculadora</h2><p>Calculadoras gratis en español. Resultados orientativos que no sustituyen el consejo de un profesional.</p><p>© 2026 Tu Calculadora</p></div>
+<div><h2>Calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></div>
+<div><h2>Información</h2><ul><li><a href="/sobre-nosotros/">Sobre nosotros</a></li><li><a href="/metodologia/">Metodología y fuentes</a></li><li><a href="/contacto/">Contacto</a></li><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/politica-de-cookies/">Política de cookies</a></li><li><a href="/terminos-de-uso/">Términos de uso</a></li></ul></div>
+</div></footer>
+<script src="/assets/js/site.js?v=c7bd2306" defer></script><script src="/assets/js/core.js?v=c7bd2306" defer></script><script src="/assets/js/ui.js?v=c7bd2306" defer></script><script src="/assets/js/alquiler.js?v=c7bd2306" defer></script>
+</body>
+</html>

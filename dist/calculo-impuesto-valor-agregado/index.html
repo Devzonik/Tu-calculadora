@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cálculo del impuesto al valor agregado a pagar</title>
+<meta name="description" content="Cálculo del impuesto al valor agregado: resta el IVA soportado al IVA repercutido y descubre cuánto debes ingresar o compensar en tu liquidación.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Tu Calculadora">
+<meta property="og:title" content="Cálculo del impuesto al valor agregado a pagar">
+<meta property="og:description" content="Cálculo del impuesto al valor agregado: resta el IVA soportado al IVA repercutido y descubre cuánto debes ingresar o compensar en tu liquidación.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#13203a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/style.css?v=c7bd2306">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Cálculo del impuesto al valor agregado a pagar", "description": "Cálculo del impuesto al valor agregado: resta el IVA soportado al IVA repercutido y descubre cuánto debes ingresar o compensar en tu liquidación.", "inLanguage": "es", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "dateModified": "2026-12-08"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio"}, {"@type": "ListItem", "position": 2, "name": "Impuestos"}, {"@type": "ListItem", "position": 3, "name": "Impuesto al valor agregado"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Qué pasa si el IVA soportado es mayor que el repercutido?", "acceptedAnswer": {"@type": "Answer", "text": "La liquidación sale negativa. Puedes compensar ese saldo en periodos siguientes y, en la última liquidación del año, solicitar la devolución."}}, {"@type": "Question", "name": "¿Todo el IVA de mis gastos es deducible?", "acceptedAnswer": {"@type": "Answer", "text": "No. Debe estar vinculado a tu actividad, documentado con factura completa y no estar excluido por la ley. Algunos gastos, como los de un vehículo de uso mixto, solo se deducen en parte."}}, {"@type": "Question", "name": "¿Cuál es la diferencia entre IVA repercutido y soportado?", "acceptedAnswer": {"@type": "Answer", "text": "El repercutido es el que cobras a tus clientes; el soportado es el que pagas a tus proveedores."}}, {"@type": "Question", "name": "¿Es lo mismo impuesto al valor agregado que IVA?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. «Impuesto al Valor Agregado» es la denominación habitual en Latinoamérica e «Impuesto sobre el Valor Añadido» la que se usa en España."}}, {"@type": "Question", "name": "¿Los recargos de equivalencia se incluyen aquí?", "acceptedAnswer": {"@type": "Answer", "text": "No. Los comerciantes minoristas en recargo de equivalencia siguen un régimen especial y normalmente no presentan el modelo 303 por esa actividad."}}, {"@type": "Question", "name": "¿Este resultado sirve como declaración oficial?", "acceptedAnswer": {"@type": "Answer", "text": "No. Es una estimación para planificar tu tesorería. La declaración se presenta en la sede electrónica de tu administración tributaria."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><b aria-hidden="true">=</b>Tu Calculadora</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav id="nav" aria-label="Principal"><ul><li><a href="/impuestos/">Impuestos</a></li><li><a href="/finanzas/">Finanzas</a></li><li><a href="/calcular-imc/">IMC</a></li><li><a href="/calculadora-volumen/">Volumen</a></li></ul></nav>
+</div></header>
+<main id="contenido" class="wrap">
+<nav class="crumbs" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/impuestos/">Impuestos</a></li><li aria-current="page">Impuesto al valor agregado</li></ol></nav>
+<h1>Cálculo del impuesto al valor agregado a pagar</h1>
+<p class="lead">Introduce tus ventas y compras sin IVA para saber si tu liquidación sale a ingresar o a compensar.</p>
+<div class="layout"><div>
+<form id="calc" class="calc" novalidate>
+<div class="calc-in"><fieldset class="group"><legend>Ventas (IVA repercutido)</legend><div class="field" id="s21-wrap"><label for="s21" id="s21-label">Base al 21 %</label><div class="control"><input id="s21" type="text" inputmode="decimal" autocomplete="off" value="10000"><span class="suffix" aria-hidden="true">€</span></div></div><div class="field" id="s10-wrap"><label for="s10" id="s10-label">Base al 10 %</label><div class="control"><input id="s10" type="text" inputmode="decimal" autocomplete="off" value="0"><span class="suffix" aria-hidden="true">€</span></div></div><div class="field" id="s4-wrap"><label for="s4" id="s4-label">Base al 4 %</label><div class="control"><input id="s4" type="text" inputmode="decimal" autocomplete="off" value="0"><span class="suffix" aria-hidden="true">€</span></div></div></fieldset><fieldset class="group"><legend>Compras y gastos deducibles (IVA soportado)</legend><div class="field" id="p21-wrap"><label for="p21" id="p21-label">Base al 21 %</label><div class="control"><input id="p21" type="text" inputmode="decimal" autocomplete="off" value="4000"><span class="suffix" aria-hidden="true">€</span></div></div><div class="field" id="p10-wrap"><label for="p10" id="p10-label">Base al 10 %</label><div class="control"><input id="p10" type="text" inputmode="decimal" autocomplete="off" value="0"><span class="suffix" aria-hidden="true">€</span></div></div><div class="field" id="p4-wrap"><label for="p4" id="p4-label">Base al 4 %</label><div class="control"><input id="p4" type="text" inputmode="decimal" autocomplete="off" value="0"><span class="suffix" aria-hidden="true">€</span></div></div></fieldset><div class="field" id="prev-wrap"><label for="prev" id="prev-label">Cuota a compensar de periodos anteriores</label><div class="control"><input id="prev" type="text" inputmode="decimal" autocomplete="off" value="0"><span class="suffix" aria-hidden="true">€</span></div></div><p id="calc-error" class="error" role="alert" hidden></p><button type="submit" class="btn">Calcular liquidación</button></div>
+<div class="calc-out" id="results">
+<div class="screen" aria-live="polite"><span class="screen-label" id="main-label">IVA a ingresar</span><output class="screen-value" id="main">–</output></div>
+<dl class="receipt"><div class="line"><dt>IVA repercutido (ventas)</dt><dd id="out">–</dd></div><div class="line"><dt>IVA soportado (compras)</dt><dd id="inp">–</dd></div><div class="line"><dt>Compensación anterior</dt><dd id="prv">–</dd></div></dl>
+</div>
+</form>
+<noscript><p class="note">Activa JavaScript para usar la calculadora.</p></noscript>
+<article class="prose">
+
+<h2>Qué es el impuesto al valor agregado</h2>
+<p>El impuesto al valor agregado, llamado en España Impuesto sobre el Valor Añadido, grava el consumo en cada fase de producción y venta. Cada empresa solo aporta la parte que corresponde al valor que ella añade: cobra IVA a sus clientes y descuenta el que ha pagado a sus proveedores.</p>
+<h2>Fórmula de la liquidación</h2>
+<p class="formula">IVA a pagar = IVA repercutido − IVA soportado deducible − cuotas a compensar</p>
+<ul>
+<li><strong>IVA repercutido:</strong> el que añades en tus facturas de venta.</li>
+<li><strong>IVA soportado deducible:</strong> el de compras y gastos relacionados con tu actividad y justificados con factura.</li>
+<li><strong>Cuotas a compensar:</strong> saldo a tu favor de liquidaciones anteriores.</li>
+</ul>
+<h3>Ejemplo de un trimestre</h3>
+<p>Facturas 10.000 € al 21 % (repercutes 2.100 €) y compras 4.000 € al 21 % (soportas 840 €). Debes ingresar 2.100 − 840 = <strong>1.260 €</strong>.</p>
+<h2>Ejemplo de la cadena de valor</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Fase</th><th scope="col">Venta sin IVA</th><th scope="col">IVA cobrado (21 %)</th><th scope="col">IVA pagado antes</th><th scope="col">Ingresa en Hacienda</th></tr></thead><tbody><tr><td>Fabricante de materia prima</td><td>100 €</td><td>21 €</td><td>0 €</td><td>21 €</td></tr><tr><td>Taller</td><td>250 €</td><td>52,50 €</td><td>21 €</td><td>31,50 €</td></tr><tr><td>Tienda</td><td>400 €</td><td>84 €</td><td>52,50 €</td><td>31,50 €</td></tr></tbody></table></div>
+<p>La suma ingresada es 84 €, exactamente el 21 % del precio final sin impuestos (400 €). Quien soporta el impuesto es el consumidor.</p>
+<h2>Plazos del modelo 303 en España</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Trimestre</th><th scope="col">Meses</th><th scope="col">Plazo general de presentación</th></tr></thead><tbody><tr><td>1.º</td><td>Enero a marzo</td><td>1 al 20 de abril</td></tr><tr><td>2.º</td><td>Abril a junio</td><td>1 al 20 de julio</td></tr><tr><td>3.º</td><td>Julio a septiembre</td><td>1 al 20 de octubre</td></tr><tr><td>4.º</td><td>Octubre a diciembre</td><td>1 al 30 de enero</td></tr></tbody></table></div>
+<p>Si el último día es inhábil, el plazo pasa al siguiente día hábil. Las grandes empresas y quienes están en el registro de devolución mensual presentan cada mes.</p>
+<h2>Tipos generales en países de habla hispana</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">País</th><th scope="col">Impuesto</th><th scope="col">Tipo general</th></tr></thead><tbody><tr><td>España</td><td>IVA</td><td>21 %</td></tr><tr><td>México</td><td>IVA</td><td>16 %</td></tr><tr><td>Argentina</td><td>IVA</td><td>21 %</td></tr><tr><td>Colombia</td><td>IVA</td><td>19 %</td></tr><tr><td>Chile</td><td>IVA</td><td>19 %</td></tr><tr><td>Perú</td><td>IGV</td><td>18 %</td></tr><tr><td>Ecuador</td><td>IVA</td><td>15 %</td></tr><tr><td>Uruguay</td><td>IVA</td><td>22 %</td></tr></tbody></table></div>
+<p>Los plazos, deducciones y tipos reducidos cambian en cada país. Si solo necesitas sumar o restar el impuesto a un precio, usa la herramienta para <a href="/calcular-iva/">calcular IVA</a>.</p>
+
+
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary><h3>¿Qué pasa si el IVA soportado es mayor que el repercutido?</h3></summary><p>La liquidación sale negativa. Puedes compensar ese saldo en periodos siguientes y, en la última liquidación del año, solicitar la devolución.</p></details><details><summary><h3>¿Todo el IVA de mis gastos es deducible?</h3></summary><p>No. Debe estar vinculado a tu actividad, documentado con factura completa y no estar excluido por la ley. Algunos gastos, como los de un vehículo de uso mixto, solo se deducen en parte.</p></details><details><summary><h3>¿Cuál es la diferencia entre IVA repercutido y soportado?</h3></summary><p>El repercutido es el que cobras a tus clientes; el soportado es el que pagas a tus proveedores.</p></details><details><summary><h3>¿Es lo mismo impuesto al valor agregado que IVA?</h3></summary><p>Sí. «Impuesto al Valor Agregado» es la denominación habitual en Latinoamérica e «Impuesto sobre el Valor Añadido» la que se usa en España.</p></details><details><summary><h3>¿Los recargos de equivalencia se incluyen aquí?</h3></summary><p>No. Los comerciantes minoristas en recargo de equivalencia siguen un régimen especial y normalmente no presentan el modelo 303 por esa actividad.</p></details><details><summary><h3>¿Este resultado sirve como declaración oficial?</h3></summary><p>No. Es una estimación para planificar tu tesorería. La declaración se presenta en la sede electrónica de tu administración tributaria.</p></details></section>
+<h2>Fuentes</h2><ul><li><a href="https://sede.agenciatributaria.gob.es/Sede/iva.html" rel="noopener">Agencia Tributaria: modelo 303</a></li></ul>
+<p class="meta">Actualizado el <time datetime="2026-12-08">8 de diciembre de 2026</time>. Consulta nuestra <a href="/metodologia/">metodología</a>.</p>
+</article>
+<section class="related"><h2>Calculadoras relacionadas</h2><ul><li><a href="/calcular-iva/">Calcular IVA de un precio</a></li><li><a href="/calculo-irpf-2026/">Cálculo del IRPF 2026</a></li><li><a href="/calculadora-prestamos/">Calculadora de préstamos</a></li></ul></section>
+</div>
+<aside class="side"><nav aria-label="Todas las calculadoras"><h2>Todas las calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/" aria-current=page>Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></nav></aside>
+</div>
+</main>
+<footer><div class="wrap cols">
+<div><h2>Tu Calculadora</h2><p>Calculadoras gratis en español. Resultados orientativos que no sustituyen el consejo de un profesional.</p><p>© 2026 Tu Calculadora</p></div>
+<div><h2>Calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></div>
+<div><h2>Información</h2><ul><li><a href="/sobre-nosotros/">Sobre nosotros</a></li><li><a href="/metodologia/">Metodología y fuentes</a></li><li><a href="/contacto/">Contacto</a></li><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/politica-de-cookies/">Política de cookies</a></li><li><a href="/terminos-de-uso/">Términos de uso</a></li></ul></div>
+</div></footer>
+<script src="/assets/js/site.js?v=c7bd2306" defer></script><script src="/assets/js/core.js?v=c7bd2306" defer></script><script src="/assets/js/ui.js?v=c7bd2306" defer></script><script src="/assets/js/iva-liquidacion.js?v=c7bd2306" defer></script>
+</body>
+</html>

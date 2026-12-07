@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bet Calculator: calculadora de apuestas y BetMentor</title>
+<meta name="description" content="Bet calculator independiente (¿buscabas BetMentor?): calcula ganancias de apuestas simples y combinadas, convierte cuotas y mide el margen. +18.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Tu Calculadora">
+<meta property="og:title" content="Bet Calculator: calculadora de apuestas y BetMentor">
+<meta property="og:description" content="Bet calculator independiente (¿buscabas BetMentor?): calcula ganancias de apuestas simples y combinadas, convierte cuotas y mide el margen. +18.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#13203a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/style.css?v=c7bd2306">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Bet calculator: calculadora de apuestas simples y combinadas", "description": "Bet calculator independiente (¿buscabas BetMentor?): calcula ganancias de apuestas simples y combinadas, convierte cuotas y mide el margen. +18.", "inLanguage": "es", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "dateModified": "2026-12-08"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio"}, {"@type": "ListItem", "position": 2, "name": "Finanzas"}, {"@type": "ListItem", "position": 3, "name": "Apuestas (bet calculator)"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Es esta la calculadora oficial de BetMentor?", "acceptedAnswer": {"@type": "Answer", "text": "No. Es una herramienta independiente de Tu Calculadora, sin relación con BetMentor ni con ningún operador."}}, {"@type": "Question", "name": "¿Cómo se calcula una apuesta combinada?", "acceptedAnswer": {"@type": "Answer", "text": "Multiplica las cuotas decimales de todas las selecciones y el resultado por el importe apostado."}}, {"@type": "Question", "name": "¿Qué es la probabilidad implícita?", "acceptedAnswer": {"@type": "Answer", "text": "Es la probabilidad que refleja una cuota: 100 dividido entre la cuota decimal."}}, {"@type": "Question", "name": "¿Qué es el margen de la casa?", "acceptedAnswer": {"@type": "Answer", "text": "Es el exceso sobre el 100 % al sumar las probabilidades implícitas de todos los resultados. Es la ventaja del operador."}}, {"@type": "Question", "name": "¿Esta calculadora predice resultados?", "acceptedAnswer": {"@type": "Answer", "text": "No. Solo hace operaciones matemáticas; no ofrece pronósticos ni consejos de apuesta."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><b aria-hidden="true">=</b>Tu Calculadora</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav id="nav" aria-label="Principal"><ul><li><a href="/impuestos/">Impuestos</a></li><li><a href="/finanzas/">Finanzas</a></li><li><a href="/calcular-imc/">IMC</a></li><li><a href="/calculadora-volumen/">Volumen</a></li></ul></nav>
+</div></header>
+<main id="contenido" class="wrap">
+<nav class="crumbs" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/finanzas/">Finanzas</a></li><li aria-current="page">Apuestas (bet calculator)</li></ol></nav>
+<h1>Bet calculator: calculadora de apuestas simples y combinadas</h1>
+<p class="lead">Calcula el retorno, el beneficio y la probabilidad implícita antes de decidir nada. Solo para mayores de 18 años.</p>
+<div class="layout"><div>
+<form id="calc" class="calc" novalidate>
+<div class="calc-in"><div class="field" id="stake-wrap"><label for="stake" id="stake-label">Importe apostado</label><div class="control"><input id="stake" type="text" inputmode="decimal" autocomplete="off" value="10"><span class="suffix" aria-hidden="true">€</span></div></div><div class="field" id="format-wrap"><label for="format">Formato de cuota</label><div class="control"><select id="format"><option value="decimal">Decimal (2,50)</option><option value="fraccional">Fraccional (3/2)</option><option value="americana">Americana (+150)</option></select></div></div><div id="legs" class="legs"></div><div class="legs-actions"><button type="button" id="add" data-recalc class="btn-ghost">Añadir selección</button><button type="button" id="remove" data-recalc class="btn-ghost">Quitar última</button></div><p id="calc-error" class="error" role="alert" hidden></p><button type="submit" class="btn">Calcular apuesta</button></div>
+<div class="calc-out" id="results">
+<div class="screen" aria-live="polite"><span class="screen-label" id="main-label">Retorno total si aciertas</span><output class="screen-value" id="main">–</output></div>
+<dl class="receipt"><div class="line"><dt>Tipo</dt><dd id="type">–</dd></div><div class="line"><dt>Beneficio neto</dt><dd id="profit">–</dd></div><div class="line"><dt>Cuota total (decimal)</dt><dd id="odds">–</dd></div><div class="line"><dt>Probabilidad implícita</dt><dd id="prob">–</dd></div></dl>
+</div>
+</form>
+<noscript><p class="note">Activa JavaScript para usar la calculadora.</p></noscript><p class="note warn">+18. Jugar puede causar adicción. Esta página no acepta apuestas ni recomienda casas de apuestas. Si el juego te está afectando, llama gratis a FEJAR: <a href="tel:900200225">900 200 225</a>.</p>
+<article class="prose">
+
+<p class="note">Tu Calculadora es una herramienta independiente. No está afiliada, patrocinada ni aprobada por BetMentor ni por ningún operador de juego. Si buscabas una «bet calculator BetMentor», aquí puedes hacer los cálculos básicos sin registrarte.</p>
+<h2>Cómo se calculan las ganancias de una apuesta</h2>
+<p class="formula">Retorno = importe × cuota · Beneficio = retorno − importe</p>
+<p>En una combinada, las cuotas se multiplican entre sí. Con 10 € en dos selecciones a 1,80 y 2,00, la cuota total es 3,60 y el retorno 36 €. Para cobrar tienes que acertar <strong>las dos</strong>.</p>
+<h2>Formatos de cuota y probabilidad implícita</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Decimal</th><th scope="col">Fraccional</th><th scope="col">Americana</th><th scope="col">Probabilidad implícita</th></tr></thead><tbody><tr><td>1,50</td><td>1/2</td><td>-200</td><td>66,7 %</td></tr><tr><td>2,00</td><td>1/1</td><td>+100</td><td>50 %</td></tr><tr><td>2,50</td><td>3/2</td><td>+150</td><td>40 %</td></tr><tr><td>4,00</td><td>3/1</td><td>+300</td><td>25 %</td></tr><tr><td>10,00</td><td>9/1</td><td>+900</td><td>10 %</td></tr></tbody></table></div>
+<p>La probabilidad implícita es 100 ÷ cuota decimal. No es la probabilidad real del suceso: incluye el margen del operador.</p>
+<h2>Calculadora del margen de la casa</h2><p>Escribe las cuotas decimales de todos los resultados de un mismo mercado. Deja vacía la «X» si no hay empate.</p><form id="margin-form" class="mini" novalidate><div class="field" id="m1-wrap"><label for="m1" id="m1-label">Cuota 1</label><div class="control"><input id="m1" type="text" inputmode="decimal" autocomplete="off" value="1,91"></div></div><div class="field" id="mx-wrap"><label for="mx" id="mx-label">Cuota X</label><div class="control"><input id="mx" type="text" inputmode="decimal" autocomplete="off" value=""></div></div><div class="field" id="m2-wrap"><label for="m2" id="m2-label">Cuota 2</label><div class="control"><input id="m2" type="text" inputmode="decimal" autocomplete="off" value="1,91"></div></div><p class="mini-out">Margen de la casa: <output id="margin">–</output></p></form>
+<h2>Por qué las combinadas son más arriesgadas</h2>
+<p>El margen se acumula con cada selección. Si cada suceso tiene un 50 % real de probabilidad y la cuota es 1,91, en una apuesta simple pierdes de media un 4,5 % de lo apostado; en una combinada de tres, cerca del 13 %. El premio grande llega muy pocas veces.</p>
+<h2>Juego responsable</h2>
+<ul>
+<li>Apostar no es una forma de ganar dinero ni de recuperar pérdidas.</li>
+<li>Fija antes un límite de dinero y de tiempo, y respétalo.</li>
+<li>En España puedes inscribirte en el registro de autoprohibición (RGIAJ) de la Dirección General de Ordenación del Juego.</li>
+<li>FEJAR atiende gratis en el 900 200 225.</li>
+</ul>
+<p>Si quieres calcular dinero que sí puedes planificar, prueba el <a href="/calculadora-prestamos/">simulador de préstamos</a> o el <a href="/calculo-irpf-2026/">cálculo de sueldo neto 2026</a>.</p>
+
+
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary><h3>¿Es esta la calculadora oficial de BetMentor?</h3></summary><p>No. Es una herramienta independiente de Tu Calculadora, sin relación con BetMentor ni con ningún operador.</p></details><details><summary><h3>¿Cómo se calcula una apuesta combinada?</h3></summary><p>Multiplica las cuotas decimales de todas las selecciones y el resultado por el importe apostado.</p></details><details><summary><h3>¿Qué es la probabilidad implícita?</h3></summary><p>Es la probabilidad que refleja una cuota: 100 dividido entre la cuota decimal.</p></details><details><summary><h3>¿Qué es el margen de la casa?</h3></summary><p>Es el exceso sobre el 100 % al sumar las probabilidades implícitas de todos los resultados. Es la ventaja del operador.</p></details><details><summary><h3>¿Esta calculadora predice resultados?</h3></summary><p>No. Solo hace operaciones matemáticas; no ofrece pronósticos ni consejos de apuesta.</p></details></section>
+<h2>Fuentes</h2><ul><li><a href="https://www.jugarbien.es/" rel="noopener">DGOJ: Jugar Bien</a></li><li><a href="https://fejar.org/" rel="noopener">FEJAR</a></li></ul>
+<p class="meta">Actualizado el <time datetime="2026-12-08">8 de diciembre de 2026</time>. Consulta nuestra <a href="/metodologia/">metodología</a>.</p>
+</article>
+<section class="related"><h2>Calculadoras relacionadas</h2><ul><li><a href="/calculadora-prestamos/">Loan calculator</a></li><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li></ul></section>
+</div>
+<aside class="side"><nav aria-label="Todas las calculadoras"><h2>Todas las calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/" aria-current=page>Apuestas (bet calculator)</a></li></ul></nav></aside>
+</div>
+</main>
+<footer><div class="wrap cols">
+<div><h2>Tu Calculadora</h2><p>Calculadoras gratis en español. Resultados orientativos que no sustituyen el consejo de un profesional.</p><p>© 2026 Tu Calculadora</p></div>
+<div><h2>Calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></div>
+<div><h2>Información</h2><ul><li><a href="/sobre-nosotros/">Sobre nosotros</a></li><li><a href="/metodologia/">Metodología y fuentes</a></li><li><a href="/contacto/">Contacto</a></li><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/politica-de-cookies/">Política de cookies</a></li><li><a href="/terminos-de-uso/">Términos de uso</a></li></ul></div>
+</div></footer>
+<script src="/assets/js/site.js?v=c7bd2306" defer></script><script src="/assets/js/core.js?v=c7bd2306" defer></script><script src="/assets/js/ui.js?v=c7bd2306" defer></script><script src="/assets/js/apuestas.js?v=c7bd2306" defer></script>
+</body>
+</html>

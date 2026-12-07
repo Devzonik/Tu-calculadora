@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Loan Calculator: calculadora de préstamos online</title>
+<meta name="description" content="Loan calculator en español: calcula la cuota mensual, los intereses, la TAE y el cuadro de amortización de un préstamo personal o hipoteca. Gratis.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Tu Calculadora">
+<meta property="og:title" content="Loan Calculator: calculadora de préstamos online">
+<meta property="og:description" content="Loan calculator en español: calcula la cuota mensual, los intereses, la TAE y el cuadro de amortización de un préstamo personal o hipoteca. Gratis.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#13203a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/style.css?v=c7bd2306">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Loan calculator: calculadora de préstamos en español", "description": "Loan calculator en español: calcula la cuota mensual, los intereses, la TAE y el cuadro de amortización de un préstamo personal o hipoteca. Gratis.", "inLanguage": "es", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "dateModified": "2026-12-08"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio"}, {"@type": "ListItem", "position": 2, "name": "Finanzas"}, {"@type": "ListItem", "position": 3, "name": "Préstamos (loan calculator)"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Sirve esta loan calculator para una hipoteca?", "acceptedAnswer": {"@type": "Answer", "text": "Sí, para una hipoteca a tipo fijo. Introduce el capital, el TIN y el plazo en años. En hipotecas variables la cuota cambia en cada revisión."}}, {"@type": "Question", "name": "¿Qué cuota puedo permitirme?", "acceptedAnswer": {"@type": "Answer", "text": "Una referencia prudente es que el conjunto de tus deudas no supere el 30 % o 35 % de tus ingresos netos mensuales."}}, {"@type": "Question", "name": "¿Qué es el sistema de amortización francés?", "acceptedAnswer": {"@type": "Answer", "text": "Es el método de cuota constante: la proporción de intereses baja y la de capital sube con cada mensualidad."}}, {"@type": "Question", "name": "¿Es mejor reducir cuota o plazo al amortizar?", "acceptedAnswer": {"@type": "Answer", "text": "Reducir plazo suele ahorrar más intereses. Reducir cuota mejora tu margen mensual. Depende de tu situación."}}, {"@type": "Question", "name": "¿La calculadora incluye seguros o notaría?", "acceptedAnswer": {"@type": "Answer", "text": "No. Solo capital, intereses y comisión de apertura."}}, {"@type": "Question", "name": "¿Pedís mis datos para calcular?", "acceptedAnswer": {"@type": "Answer", "text": "No. No hay registro y las cifras se procesan en tu propio navegador."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><b aria-hidden="true">=</b>Tu Calculadora</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav id="nav" aria-label="Principal"><ul><li><a href="/impuestos/">Impuestos</a></li><li><a href="/finanzas/">Finanzas</a></li><li><a href="/calcular-imc/">IMC</a></li><li><a href="/calculadora-volumen/">Volumen</a></li></ul></nav>
+</div></header>
+<main id="contenido" class="wrap">
+<nav class="crumbs" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/finanzas/">Finanzas</a></li><li aria-current="page">Préstamos (loan calculator)</li></ol></nav>
+<h1>Loan calculator: calculadora de préstamos en español</h1>
+<p class="lead">Calcula la cuota mensual de tu préstamo, cuántos intereses pagarás y cómo baja la deuda año a año.</p>
+<div class="layout"><div>
+<form id="calc" class="calc" novalidate>
+<div class="calc-in"><div class="field" id="principal-wrap"><label for="principal" id="principal-label">Importe del préstamo</label><div class="control"><input id="principal" type="text" inputmode="decimal" autocomplete="off" value="10000"><span class="suffix" aria-hidden="true">€</span></div></div><div class="field" id="rate-wrap"><label for="rate" id="rate-label">TIN (interés nominal anual)</label><div class="control"><input id="rate" type="text" inputmode="decimal" autocomplete="off" value="6"><span class="suffix" aria-hidden="true">%</span></div></div><div class="field" id="term-wrap"><label for="term" id="term-label">Plazo</label><div class="control"><input id="term" type="text" inputmode="decimal" autocomplete="off" value="5"></div></div><div class="field" id="unit-wrap"><label for="unit">Plazo expresado en</label><div class="control"><select id="unit"><option value="years" selected>Años</option><option value="months">Meses</option></select></div></div><div class="field" id="fee-wrap"><label for="fee" id="fee-label">Comisión de apertura</label><div class="control"><input id="fee" type="text" inputmode="decimal" autocomplete="off" value="0"><span class="suffix" aria-hidden="true">%</span></div></div><p id="calc-error" class="error" role="alert" hidden></p><button type="submit" class="btn">Calcular préstamo</button></div>
+<div class="calc-out" id="results">
+<div class="screen" aria-live="polite"><span class="screen-label" id="main-label">Cuota mensual</span><output class="screen-value" id="main">–</output></div>
+<dl class="receipt"><div class="line"><dt>Intereses totales</dt><dd id="interest">–</dd></div><div class="line"><dt>Comisión de apertura</dt><dd id="fee-out">–</dd></div><div class="line"><dt>Coste total devuelto</dt><dd id="total">–</dd></div><div class="line"><dt>TAE estimada</dt><dd id="tae">–</dd></div></dl>
+</div>
+</form>
+<noscript><p class="note">Activa JavaScript para usar la calculadora.</p></noscript><details class="data"><summary>Ver cuadro de amortización por años</summary><div class="table-wrap"><table><thead><tr><th scope="col">Año</th><th scope="col">Pagado</th><th scope="col">Intereses</th><th scope="col">Capital</th><th scope="col">Pendiente</th></tr></thead><tbody id="amort"></tbody></table></div></details>
+<article class="prose">
+
+<h2>Cómo funciona esta loan calculator</h2>
+<p>La calculadora usa el <strong>sistema de amortización francés</strong>, el más habitual en España para préstamos personales e hipotecas: pagas la misma cuota todos los meses, con más intereses al principio y más capital al final.</p>
+<p class="formula">Cuota = C × i ÷ (1 − (1 + i)<sup>−n</sup>)</p>
+<p>Donde <em>C</em> es el capital, <em>i</em> el interés mensual (TIN ÷ 12) y <em>n</em> el número de meses.</p>
+<h3>Ejemplo</h3>
+<p>Un préstamo de 10.000 € a 5 años con un TIN del 6 % tiene una cuota de <strong>193,33 €</strong>. En total devuelves unos 11.599,68 €, de los que 1.599,68 € son intereses.</p>
+<h2>TIN y TAE: la diferencia que importa al comparar</h2>
+<p>El <strong>TIN</strong> es el precio del dinero. La <strong>TAE</strong> incluye además la frecuencia de pago y gastos como la comisión de apertura, así que sirve mejor para comparar ofertas con el mismo plazo. La TAE que ves aquí solo considera la comisión de apertura; seguros u otros productos vinculados la elevarían.</p>
+<h2>Cuotas orientativas al 7 % TIN</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Importe</th><th scope="col">24 meses</th><th scope="col">48 meses</th><th scope="col">72 meses</th><th scope="col">96 meses</th></tr></thead><tbody><tr><td>3.000 €</td><td>134,32 €</td><td>71,84 €</td><td>51,15 €</td><td>40,90 €</td></tr><tr><td>6.000 €</td><td>268,64 €</td><td>143,68 €</td><td>102,29 €</td><td>81,80 €</td></tr><tr><td>10.000 €</td><td>447,73 €</td><td>239,46 €</td><td>170,49 €</td><td>136,34 €</td></tr><tr><td>15.000 €</td><td>671,59 €</td><td>359,19 €</td><td>255,74 €</td><td>204,51 €</td></tr><tr><td>20.000 €</td><td>895,45 €</td><td>478,92 €</td><td>340,98 €</td><td>272,67 €</td></tr><tr><td>30.000 €</td><td>1.343,18 €</td><td>718,39 €</td><td>511,47 €</td><td>409,01 €</td></tr></tbody></table></div>
+<h2>Cómo pagar menos intereses</h2>
+<ul>
+<li><strong>Acorta el plazo</strong> si tu presupuesto lo permite: la cuota sube, pero el coste total baja.</li>
+<li><strong>Compara por TAE</strong> y no solo por la cuota mensual.</li>
+<li><strong>Amortiza anticipadamente</strong> cuando tengas ahorro, revisando antes la comisión que marque tu contrato.</li>
+<li><strong>Revisa los productos vinculados</strong>: un TIN más bajo con un seguro caro puede salir peor.</li>
+</ul>
+<p>Antes de firmar, calcula cuánto te queda de sueldo con el <a href="/calculo-irpf-2026/">cálculo del IRPF 2026</a>. Si el préstamo es para una casa, usa la <a href="/alquilar-o-comprar/">rent vs buy calculator</a> para ver si compensa comprar.</p>
+
+
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary><h3>¿Sirve esta loan calculator para una hipoteca?</h3></summary><p>Sí, para una hipoteca a tipo fijo. Introduce el capital, el TIN y el plazo en años. En hipotecas variables la cuota cambia en cada revisión.</p></details><details><summary><h3>¿Qué cuota puedo permitirme?</h3></summary><p>Una referencia prudente es que el conjunto de tus deudas no supere el 30 % o 35 % de tus ingresos netos mensuales.</p></details><details><summary><h3>¿Qué es el sistema de amortización francés?</h3></summary><p>Es el método de cuota constante: la proporción de intereses baja y la de capital sube con cada mensualidad.</p></details><details><summary><h3>¿Es mejor reducir cuota o plazo al amortizar?</h3></summary><p>Reducir plazo suele ahorrar más intereses. Reducir cuota mejora tu margen mensual. Depende de tu situación.</p></details><details><summary><h3>¿La calculadora incluye seguros o notaría?</h3></summary><p>No. Solo capital, intereses y comisión de apertura.</p></details><details><summary><h3>¿Pedís mis datos para calcular?</h3></summary><p>No. No hay registro y las cifras se procesan en tu propio navegador.</p></details></section>
+<h2>Fuentes</h2><ul><li><a href="https://clientebancario.bde.es/" rel="noopener">Banco de España: Cliente bancario</a></li></ul>
+<p class="meta">Actualizado el <time datetime="2026-12-08">8 de diciembre de 2026</time>. Consulta nuestra <a href="/metodologia/">metodología</a>.</p>
+</article>
+<section class="related"><h2>Calculadoras relacionadas</h2><ul><li><a href="/alquilar-o-comprar/">Rent vs buy calculator</a></li><li><a href="/calculo-irpf-2026/">Calcula tu sueldo neto en 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li></ul></section>
+</div>
+<aside class="side"><nav aria-label="Todas las calculadoras"><h2>Todas las calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/" aria-current=page>Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></nav></aside>
+</div>
+</main>
+<footer><div class="wrap cols">
+<div><h2>Tu Calculadora</h2><p>Calculadoras gratis en español. Resultados orientativos que no sustituyen el consejo de un profesional.</p><p>© 2026 Tu Calculadora</p></div>
+<div><h2>Calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></div>
+<div><h2>Información</h2><ul><li><a href="/sobre-nosotros/">Sobre nosotros</a></li><li><a href="/metodologia/">Metodología y fuentes</a></li><li><a href="/contacto/">Contacto</a></li><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/politica-de-cookies/">Política de cookies</a></li><li><a href="/terminos-de-uso/">Términos de uso</a></li></ul></div>
+</div></footer>
+<script src="/assets/js/site.js?v=c7bd2306" defer></script><script src="/assets/js/core.js?v=c7bd2306" defer></script><script src="/assets/js/ui.js?v=c7bd2306" defer></script><script src="/assets/js/prestamos.js?v=c7bd2306" defer></script>
+</body>
+</html>

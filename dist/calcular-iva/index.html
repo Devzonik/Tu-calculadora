@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Calcular IVA online: añadir o quitar 21%, 10% y 4%</title>
+<meta name="description" content="Calcular IVA es fácil: añade o quita el 21 %, 10 % o 4 % a cualquier importe y obtén base imponible, cuota y total al instante. Gratis y sin registro.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Tu Calculadora">
+<meta property="og:title" content="Calcular IVA online: añadir o quitar 21%, 10% y 4%">
+<meta property="og:description" content="Calcular IVA es fácil: añade o quita el 21 %, 10 % o 4 % a cualquier importe y obtén base imponible, cuota y total al instante. Gratis y sin registro.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#13203a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/style.css?v=c7bd2306">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Calcular IVA: añadir o quitar el IVA de un precio", "description": "Calcular IVA es fácil: añade o quita el 21 %, 10 % o 4 % a cualquier importe y obtén base imponible, cuota y total al instante. Gratis y sin registro.", "inLanguage": "es", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "dateModified": "2026-12-08"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio"}, {"@type": "ListItem", "position": 2, "name": "Impuestos"}, {"@type": "ListItem", "position": 3, "name": "Calcular IVA"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo se calcula el 21 % de IVA?", "acceptedAnswer": {"@type": "Answer", "text": "Multiplica la base por 0,21 para obtener la cuota, o por 1,21 para obtener directamente el precio con IVA. Con 50 €, la cuota es 10,50 € y el total 60,50 €."}}, {"@type": "Question", "name": "¿Cómo saco el IVA de un total?", "acceptedAnswer": {"@type": "Answer", "text": "Divide el total entre 1,21 (si el tipo es del 21 %), 1,10 (10 %) o 1,04 (4 %). El resultado es la base imponible y la diferencia con el total es el IVA."}}, {"@type": "Question", "name": "¿Qué diferencia hay entre base imponible y total?", "acceptedAnswer": {"@type": "Answer", "text": "La base imponible es el precio antes de impuestos. El total es la base más la cuota de IVA, es decir, lo que paga el cliente."}}, {"@type": "Question", "name": "¿Qué IVA lleva la compra de una vivienda?", "acceptedAnswer": {"@type": "Answer", "text": "La vivienda nueva tributa al 10 % de IVA en general. La de segunda mano no lleva IVA, sino el Impuesto de Transmisiones Patrimoniales (ITP), que fija cada comunidad."}}, {"@type": "Question", "name": "¿Puedo calcular el IVA de otros países?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Elige «Otro porcentaje» y escribe el tipo, por ejemplo 16 en México, 19 en Chile y Colombia o 18 de IGV en Perú."}}, {"@type": "Question", "name": "¿Esta calculadora guarda mis importes?", "acceptedAnswer": {"@type": "Answer", "text": "No. El cálculo se hace en tu navegador y las cifras que escribes no se envían a ningún servidor."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><b aria-hidden="true">=</b>Tu Calculadora</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav id="nav" aria-label="Principal"><ul><li><a href="/impuestos/">Impuestos</a></li><li><a href="/finanzas/">Finanzas</a></li><li><a href="/calcular-imc/">IMC</a></li><li><a href="/calculadora-volumen/">Volumen</a></li></ul></nav>
+</div></header>
+<main id="contenido" class="wrap">
+<nav class="crumbs" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li><a href="/impuestos/">Impuestos</a></li><li aria-current="page">Calcular IVA</li></ol></nav>
+<h1>Calcular IVA: añadir o quitar el IVA de un precio</h1>
+<p class="lead">Escribe el importe, elige el tipo y verás al momento la base imponible, la cuota de IVA y el total.</p>
+<div class="layout"><div>
+<form id="calc" class="calc" novalidate>
+<div class="calc-in"><fieldset class="seg"><legend>Qué quieres hacer</legend><label><input type="radio" name="mode" value="add" checked><span>Añadir IVA</span></label><label><input type="radio" name="mode" value="remove"><span>Quitar IVA</span></label></fieldset><div class="field" id="amount-wrap"><label for="amount" id="amount-label">Importe</label><div class="control"><input id="amount" type="text" inputmode="decimal" autocomplete="off" value="100"><span class="suffix" aria-hidden="true">€</span></div></div><div class="field" id="rate-wrap"><label for="rate">Tipo de IVA</label><div class="control"><select id="rate"><option value="21">21 % general</option><option value="10">10 % reducido</option><option value="4">4 % superreducido</option><option value="otro">Otro porcentaje</option></select></div></div><div id="custom-wrap" hidden><div class="field"><label for="custom" id="custom-label">Porcentaje de IVA</label><div class="control"><input id="custom" type="text" inputmode="decimal" autocomplete="off" value="16"><span class="suffix" aria-hidden="true">%</span></div></div></div><p id="calc-error" class="error" role="alert" hidden></p><button type="submit" class="btn">Calcular</button></div>
+<div class="calc-out" id="results">
+<div class="screen" aria-live="polite"><span class="screen-label" id="main-label">Precio con IVA</span><output class="screen-value" id="main">–</output></div>
+<dl class="receipt"><div class="line"><dt>Base imponible</dt><dd id="net">–</dd></div><div class="line"><dt id="vat-label">IVA</dt><dd id="vat">–</dd></div><div class="line"><dt>Total</dt><dd id="total">–</dd></div></dl>
+</div>
+</form>
+<noscript><p class="note">Activa JavaScript para usar la calculadora.</p></noscript>
+<article class="prose">
+
+<h2>Cómo calcular el IVA paso a paso</h2>
+<p>El IVA (Impuesto sobre el Valor Añadido) es un porcentaje que se suma al precio de venta de bienes y servicios. Hay dos operaciones habituales y cada una tiene su fórmula.</p>
+<h3>Añadir el IVA a un precio sin impuestos</h3>
+<p class="formula">Total = base imponible × (1 + tipo ÷ 100)</p>
+<p>Con una base de 200 € al 21 %: la cuota es 200 × 0,21 = <strong>42 €</strong> y el total, <strong>242 €</strong>.</p>
+<h3>Quitar el IVA a un precio que ya lo incluye</h3>
+<p class="formula">Base imponible = total ÷ (1 + tipo ÷ 100)</p>
+<p>Si pagas 121 € con IVA del 21 %, la base es 121 ÷ 1,21 = <strong>100 €</strong> y la cuota, 21 €. El error más común es restar el 21 % al total: 121 − 21 % da 95,59 €, y es incorrecto porque el porcentaje se aplicó sobre la base, no sobre el total.</p>
+<h2>Tipos de IVA en España en 2026</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Tipo</th><th scope="col">Porcentaje</th><th scope="col">Ejemplos habituales</th></tr></thead><tbody><tr><td>General</td><td>21 %</td><td>Ropa, electrónica, muebles, servicios profesionales, electricidad</td></tr><tr><td>Reducido</td><td>10 %</td><td>Muchos alimentos, hostelería, transporte de viajeros, vivienda nueva</td></tr><tr><td>Superreducido</td><td>4 %</td><td>Pan, leche, huevos, frutas y verduras, libros, medicamentos de uso humano</td></tr></tbody></table></div>
+<p>La lista completa y sus excepciones las publica la Agencia Tributaria. Canarias no aplica IVA sino el IGIC, y Ceuta y Melilla aplican el IPSI. En 2026 hubo rebajas temporales en energía y carburantes; comprueba el tipo vigente en la fecha de tu factura.</p>
+<h2>Tabla rápida: precios con IVA incluido</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Base</th><th scope="col">Con 21 %</th><th scope="col">Con 10 %</th><th scope="col">Con 4 %</th></tr></thead><tbody><tr><td>10 €</td><td>12,10 €</td><td>11,00 €</td><td>10,40 €</td></tr><tr><td>50 €</td><td>60,50 €</td><td>55,00 €</td><td>52,00 €</td></tr><tr><td>100 €</td><td>121,00 €</td><td>110,00 €</td><td>104,00 €</td></tr><tr><td>250 €</td><td>302,50 €</td><td>275,00 €</td><td>260,00 €</td></tr><tr><td>500 €</td><td>605,00 €</td><td>550,00 €</td><td>520,00 €</td></tr><tr><td>1.000 €</td><td>1.210,00 €</td><td>1.100,00 €</td><td>1.040,00 €</td></tr><tr><td>3.000 €</td><td>3.630,00 €</td><td>3.300,00 €</td><td>3.120,00 €</td></tr></tbody></table></div>
+<h2>IVA, factura y declaración trimestral</h2>
+<p>En una factura deben aparecer por separado la base imponible, el tipo aplicado y la cuota. Si eres autónomo o empresa, no ingresas en Hacienda todo el IVA que cobras: puedes restar el que has pagado en tus gastos deducibles. Para esa operación usa la <a href="/calculo-impuesto-valor-agregado/">calculadora del impuesto al valor agregado a pagar</a>.</p>
+<p>Si además trabajas por cuenta ajena, quizá te interese el <a href="/calculo-irpf-2026/">cálculo del IRPF 2026</a> para saber cuánto te retienen en la nómina.</p>
+
+
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary><h3>¿Cómo se calcula el 21 % de IVA?</h3></summary><p>Multiplica la base por 0,21 para obtener la cuota, o por 1,21 para obtener directamente el precio con IVA. Con 50 €, la cuota es 10,50 € y el total 60,50 €.</p></details><details><summary><h3>¿Cómo saco el IVA de un total?</h3></summary><p>Divide el total entre 1,21 (si el tipo es del 21 %), 1,10 (10 %) o 1,04 (4 %). El resultado es la base imponible y la diferencia con el total es el IVA.</p></details><details><summary><h3>¿Qué diferencia hay entre base imponible y total?</h3></summary><p>La base imponible es el precio antes de impuestos. El total es la base más la cuota de IVA, es decir, lo que paga el cliente.</p></details><details><summary><h3>¿Qué IVA lleva la compra de una vivienda?</h3></summary><p>La vivienda nueva tributa al 10 % de IVA en general. La de segunda mano no lleva IVA, sino el Impuesto de Transmisiones Patrimoniales (ITP), que fija cada comunidad.</p></details><details><summary><h3>¿Puedo calcular el IVA de otros países?</h3></summary><p>Sí. Elige «Otro porcentaje» y escribe el tipo, por ejemplo 16 en México, 19 en Chile y Colombia o 18 de IGV en Perú.</p></details><details><summary><h3>¿Esta calculadora guarda mis importes?</h3></summary><p>No. El cálculo se hace en tu navegador y las cifras que escribes no se envían a ningún servidor.</p></details></section>
+<h2>Fuentes</h2><ul><li><a href="https://sede.agenciatributaria.gob.es/Sede/iva.html" rel="noopener">Agencia Tributaria: IVA</a></li></ul>
+<p class="meta">Actualizado el <time datetime="2026-12-08">8 de diciembre de 2026</time>. Consulta nuestra <a href="/metodologia/">metodología</a>.</p>
+</article>
+<section class="related"><h2>Calculadoras relacionadas</h2><ul><li><a href="/calculo-impuesto-valor-agregado/">Calcular el IVA a ingresar en Hacienda</a></li><li><a href="/calculo-irpf-2026/">Cálculo del IRPF 2026 y sueldo neto</a></li><li><a href="/calculadora-prestamos/">Calcular la cuota de un préstamo</a></li></ul></section>
+</div>
+<aside class="side"><nav aria-label="Todas las calculadoras"><h2>Todas las calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/" aria-current=page>Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></nav></aside>
+</div>
+</main>
+<footer><div class="wrap cols">
+<div><h2>Tu Calculadora</h2><p>Calculadoras gratis en español. Resultados orientativos que no sustituyen el consejo de un profesional.</p><p>© 2026 Tu Calculadora</p></div>
+<div><h2>Calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></div>
+<div><h2>Información</h2><ul><li><a href="/sobre-nosotros/">Sobre nosotros</a></li><li><a href="/metodologia/">Metodología y fuentes</a></li><li><a href="/contacto/">Contacto</a></li><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/politica-de-cookies/">Política de cookies</a></li><li><a href="/terminos-de-uso/">Términos de uso</a></li></ul></div>
+</div></footer>
+<script src="/assets/js/site.js?v=c7bd2306" defer></script><script src="/assets/js/core.js?v=c7bd2306" defer></script><script src="/assets/js/ui.js?v=c7bd2306" defer></script><script src="/assets/js/iva.js?v=c7bd2306" defer></script>
+</body>
+</html>

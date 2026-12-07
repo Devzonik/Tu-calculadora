@@ -1,0 +1,79 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>IMC calcular: calculadora de índice de masa corporal</title>
+<meta name="description" content="IMC calcular al instante: introduce peso y altura y conoce tu índice de masa corporal, su categoría según la OMS y tu rango de peso saludable.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Tu Calculadora">
+<meta property="og:title" content="IMC calcular: calculadora de índice de masa corporal">
+<meta property="og:description" content="IMC calcular al instante: introduce peso y altura y conoce tu índice de masa corporal, su categoría según la OMS y tu rango de peso saludable.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#13203a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/style.css?v=c7bd2306">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "IMC: calcular tu índice de masa corporal", "description": "IMC calcular al instante: introduce peso y altura y conoce tu índice de masa corporal, su categoría según la OMS y tu rango de peso saludable.", "inLanguage": "es", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "dateModified": "2026-12-08"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio"}, {"@type": "ListItem", "position": 2, "name": "Calcular IMC"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cuál es el IMC normal?", "acceptedAnswer": {"@type": "Answer", "text": "Para adultos, la OMS considera peso normal un IMC entre 18,5 y 24,9."}}, {"@type": "Question", "name": "¿El IMC es igual para hombres y mujeres?", "acceptedAnswer": {"@type": "Answer", "text": "La fórmula y los puntos de corte en adultos son los mismos, aunque la proporción de grasa corporal suele diferir."}}, {"@type": "Question", "name": "¿Puedo usar el IMC si hago musculación?", "acceptedAnswer": {"@type": "Answer", "text": "Con cautela. Un IMC alto puede deberse a masa muscular y no a exceso de grasa."}}, {"@type": "Question", "name": "¿Sirve para niños?", "acceptedAnswer": {"@type": "Answer", "text": "No directamente. En menores se usan tablas de percentiles por edad y sexo que interpreta el pediatra."}}, {"@type": "Question", "name": "¿Se guardan mi peso y mi altura?", "acceptedAnswer": {"@type": "Answer", "text": "No. El cálculo se hace en tu navegador y no enviamos esos datos a ningún servidor."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><b aria-hidden="true">=</b>Tu Calculadora</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav id="nav" aria-label="Principal"><ul><li><a href="/impuestos/">Impuestos</a></li><li><a href="/finanzas/">Finanzas</a></li><li><a href="/calcular-imc/">IMC</a></li><li><a href="/calculadora-volumen/">Volumen</a></li></ul></nav>
+</div></header>
+<main id="contenido" class="wrap">
+<nav class="crumbs" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li aria-current="page">Calcular IMC</li></ol></nav>
+<h1>IMC: calcular tu índice de masa corporal</h1>
+<p class="lead">Escribe tu peso y tu altura para ver tu IMC, la categoría de la OMS y el rango de peso orientativo.</p>
+<div class="layout"><div>
+<form id="calc" class="calc" novalidate>
+<div class="calc-in"><div class="field" id="weight-wrap"><label for="weight" id="weight-label">Peso</label><div class="control"><input id="weight" type="text" inputmode="decimal" autocomplete="off" value="70"><span class="suffix" aria-hidden="true">kg</span></div></div><div class="field" id="height-wrap"><label for="height" id="height-label">Altura</label><div class="control"><input id="height" type="text" inputmode="decimal" autocomplete="off" value="175"><span class="suffix" aria-hidden="true">cm</span></div></div><p id="calc-error" class="error" role="alert" hidden></p><button type="submit" class="btn">Calcular IMC</button></div>
+<div class="calc-out" id="results">
+<div class="screen" aria-live="polite"><span class="screen-label" id="main-label">Tu IMC</span><output class="screen-value" id="main">–</output><div class="bar" aria-hidden="true"><i style="flex:3.5;background:#8ecae6"></i><i style="flex:6.5;background:#74c69d"></i><i style="flex:5;background:#ffd166"></i><i style="flex:10;background:#ef8a62"></i><b id="marker"></b></div></div>
+<dl class="receipt"><div class="line"><dt>Categoría (adultos, OMS)</dt><dd id="category">–</dd></div><div class="line"><dt>Peso orientativo para tu altura</dt><dd id="range">–</dd></div></dl>
+</div>
+</form>
+<noscript><p class="note">Activa JavaScript para usar la calculadora.</p></noscript><p class="note">Resultado informativo para personas adultas. No es un diagnóstico médico.</p>
+<article class="prose">
+
+<h2>Cómo se calcula el IMC</h2>
+<p class="formula">IMC = peso (kg) ÷ altura (m)²</p>
+<p>Una persona de 70 kg y 1,75 m tiene un IMC de 70 ÷ (1,75 × 1,75) = <strong>22,9</strong>.</p>
+<h2>Tabla de IMC para adultos según la OMS</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">IMC</th><th scope="col">Categoría</th></tr></thead><tbody><tr><td>Menos de 18,5</td><td>Bajo peso</td></tr><tr><td>18,5 – 24,9</td><td>Peso normal</td></tr><tr><td>25 – 29,9</td><td>Sobrepeso</td></tr><tr><td>30 – 34,9</td><td>Obesidad grado I</td></tr><tr><td>35 – 39,9</td><td>Obesidad grado II</td></tr><tr><td>40 o más</td><td>Obesidad grado III</td></tr></tbody></table></div>
+<h2>Peso correspondiente a un IMC normal según la altura</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Altura</th><th scope="col">Peso con IMC 18,5 – 24,9</th></tr></thead><tbody><tr><td>150 cm</td><td>41,6 – 56,0 kg</td></tr><tr><td>155 cm</td><td>44,4 – 59,8 kg</td></tr><tr><td>160 cm</td><td>47,4 – 63,7 kg</td></tr><tr><td>165 cm</td><td>50,4 – 67,8 kg</td></tr><tr><td>170 cm</td><td>53,5 – 72,0 kg</td></tr><tr><td>175 cm</td><td>56,7 – 76,3 kg</td></tr><tr><td>180 cm</td><td>59,9 – 80,7 kg</td></tr><tr><td>185 cm</td><td>63,3 – 85,2 kg</td></tr><tr><td>190 cm</td><td>66,8 – 89,9 kg</td></tr><tr><td>195 cm</td><td>70,3 – 94,7 kg</td></tr></tbody></table></div>
+<h2>Qué no dice el IMC</h2>
+<p>El IMC es una medida de cribado: relaciona peso y altura, pero no distingue entre músculo y grasa ni indica dónde se acumula la grasa. Puede clasificar mal a deportistas con mucha masa muscular, a personas mayores y a algunas poblaciones.</p>
+<ul>
+<li><strong>Niños y adolescentes:</strong> se interpreta con percentiles por edad y sexo, no con esta tabla.</li>
+<li><strong>Embarazo y lactancia:</strong> el IMC actual no es una referencia válida.</li>
+<li><strong>Perímetro de cintura:</strong> aporta información complementaria sobre la grasa abdominal.</li>
+</ul>
+<p>Si tu resultado queda fuera del rango normal o te preocupa tu salud, consulta con tu médico o con un dietista-nutricionista, que podrá valorar tu caso completo.</p>
+<p>¿Buscas otra medida? Prueba la <a href="/calculadora-volumen/">calculadora de volumen</a> o consulta todas las herramientas en la <a href="/">página principal de Tu Calculadora</a>.</p>
+
+
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary><h3>¿Cuál es el IMC normal?</h3></summary><p>Para adultos, la OMS considera peso normal un IMC entre 18,5 y 24,9.</p></details><details><summary><h3>¿El IMC es igual para hombres y mujeres?</h3></summary><p>La fórmula y los puntos de corte en adultos son los mismos, aunque la proporción de grasa corporal suele diferir.</p></details><details><summary><h3>¿Puedo usar el IMC si hago musculación?</h3></summary><p>Con cautela. Un IMC alto puede deberse a masa muscular y no a exceso de grasa.</p></details><details><summary><h3>¿Sirve para niños?</h3></summary><p>No directamente. En menores se usan tablas de percentiles por edad y sexo que interpreta el pediatra.</p></details><details><summary><h3>¿Se guardan mi peso y mi altura?</h3></summary><p>No. El cálculo se hace en tu navegador y no enviamos esos datos a ningún servidor.</p></details></section>
+<h2>Fuentes</h2><ul><li><a href="https://www.who.int/es/news-room/fact-sheets/detail/obesity-and-overweight" rel="noopener">OMS: obesidad y sobrepeso</a></li></ul>
+<p class="meta">Actualizado el <time datetime="2026-12-08">8 de diciembre de 2026</time>. Consulta nuestra <a href="/metodologia/">metodología</a>.</p>
+</article>
+<section class="related"><h2>Calculadoras relacionadas</h2><ul><li><a href="/calculadora-volumen/">Calculadora de volumen</a></li><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li></ul></section>
+</div>
+<aside class="side"><nav aria-label="Todas las calculadoras"><h2>Todas las calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/" aria-current=page>Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></nav></aside>
+</div>
+</main>
+<footer><div class="wrap cols">
+<div><h2>Tu Calculadora</h2><p>Calculadoras gratis en español. Resultados orientativos que no sustituyen el consejo de un profesional.</p><p>© 2026 Tu Calculadora</p></div>
+<div><h2>Calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></div>
+<div><h2>Información</h2><ul><li><a href="/sobre-nosotros/">Sobre nosotros</a></li><li><a href="/metodologia/">Metodología y fuentes</a></li><li><a href="/contacto/">Contacto</a></li><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/politica-de-cookies/">Política de cookies</a></li><li><a href="/terminos-de-uso/">Términos de uso</a></li></ul></div>
+</div></footer>
+<script src="/assets/js/site.js?v=c7bd2306" defer></script><script src="/assets/js/core.js?v=c7bd2306" defer></script><script src="/assets/js/ui.js?v=c7bd2306" defer></script><script src="/assets/js/imc.js?v=c7bd2306" defer></script>
+</body>
+</html>

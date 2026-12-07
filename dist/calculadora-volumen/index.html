@@ -1,0 +1,76 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Volume Calculator: calculadora de volumen y litros</title>
+<meta name="description" content="Volume calculator en español: calcula el volumen de cajas, cubos, cilindros, esferas, conos y pirámides y conviértelo a litros y metros cúbicos.">
+<meta name="robots" content="index,follow,max-image-preview:large">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_ES">
+<meta property="og:site_name" content="Tu Calculadora">
+<meta property="og:title" content="Volume Calculator: calculadora de volumen y litros">
+<meta property="og:description" content="Volume calculator en español: calcula el volumen de cajas, cubos, cilindros, esferas, conos y pirámides y conviértelo a litros y metros cúbicos.">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#13203a">
+<link rel="icon" href="/favicon.svg" type="image/svg+xml">
+<link rel="icon" href="/favicon.ico" sizes="48x48">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="manifest" href="/site.webmanifest">
+<link rel="stylesheet" href="/assets/css/style.css?v=c7bd2306">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebApplication", "name": "Volume calculator: calculadora de volumen", "description": "Volume calculator en español: calcula el volumen de cajas, cubos, cilindros, esferas, conos y pirámides y conviértelo a litros y metros cúbicos.", "inLanguage": "es", "applicationCategory": "UtilitiesApplication", "operatingSystem": "Web", "offers": {"@type": "Offer", "price": "0", "priceCurrency": "EUR"}, "dateModified": "2026-12-08"}, {"@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Inicio"}, {"@type": "ListItem", "position": 2, "name": "Volumen (volume calculator)"}]}, {"@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "¿Cómo paso de metros cúbicos a litros?", "acceptedAnswer": {"@type": "Answer", "text": "Multiplica los metros cúbicos por 1.000. Por ejemplo, 2,5 m³ son 2.500 litros."}}, {"@type": "Question", "name": "¿Cómo calculo el volumen de una habitación?", "acceptedAnswer": {"@type": "Answer", "text": "Multiplica largo por ancho por altura. Una habitación de 4 × 3 × 2,5 m tiene 30 m³."}}, {"@type": "Question", "name": "¿Qué diferencia hay entre volumen y capacidad?", "acceptedAnswer": {"@type": "Answer", "text": "El volumen es el espacio que ocupa un cuerpo; la capacidad es lo que cabe dentro de un recipiente. En depósitos usa las medidas interiores."}}, {"@type": "Question", "name": "¿Puedo usar medidas en pulgadas o pies?", "acceptedAnswer": {"@type": "Answer", "text": "Sí. Elige la unidad y la calculadora convierte el resultado a litros y metros cúbicos."}}, {"@type": "Question", "name": "¿Cómo calculo una piscina con fondo inclinado?", "acceptedAnswer": {"@type": "Answer", "text": "Usa la profundidad media: suma la mínima y la máxima y divide entre dos, si la pendiente es uniforme."}}]}]}</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+<header class="top"><div class="wrap">
+<a class="logo" href="/"><b aria-hidden="true">=</b>Tu Calculadora</a>
+<button type="button" class="menu-btn" aria-expanded="false" aria-controls="nav">Menú</button>
+<nav id="nav" aria-label="Principal"><ul><li><a href="/impuestos/">Impuestos</a></li><li><a href="/finanzas/">Finanzas</a></li><li><a href="/calcular-imc/">IMC</a></li><li><a href="/calculadora-volumen/">Volumen</a></li></ul></nav>
+</div></header>
+<main id="contenido" class="wrap">
+<nav class="crumbs" aria-label="Ruta de navegación"><ol><li><a href="/">Inicio</a></li><li aria-current="page">Volumen (volume calculator)</li></ol></nav>
+<h1>Volume calculator: calculadora de volumen</h1>
+<p class="lead">Elige la figura, escribe sus medidas y obtén el volumen en litros, metros cúbicos y más.</p>
+<div class="layout"><div>
+<form id="calc" class="calc" novalidate>
+<div class="calc-in"><div class="field" id="shape-wrap"><label for="shape">Figura</label><div class="control"><select id="shape"><option value="ortoedro">Prisma rectangular (caja, piscina, habitación)</option><option value="cubo">Cubo</option><option value="cilindro">Cilindro (depósito, tubo)</option><option value="esfera">Esfera</option><option value="cono">Cono</option><option value="piramide">Pirámide de base rectangular</option></select></div></div><div class="field" id="unit-wrap"><label for="unit">Unidad de las medidas</label><div class="control"><select id="unit"><option value="mm">Milímetros</option><option value="cm" selected>Centímetros</option><option value="m">Metros</option><option value="in">Pulgadas</option><option value="ft">Pies</option></select></div></div><div class="field" id="d0-wrap"><label for="d0" id="d0-label">Largo</label><div class="control"><input id="d0" type="text" inputmode="decimal" autocomplete="off" value="50"></div></div><div class="field" id="d1-wrap"><label for="d1" id="d1-label">Ancho</label><div class="control"><input id="d1" type="text" inputmode="decimal" autocomplete="off" value="40"></div></div><div class="field" id="d2-wrap"><label for="d2" id="d2-label">Alto</label><div class="control"><input id="d2" type="text" inputmode="decimal" autocomplete="off" value="30"></div></div><p id="calc-error" class="error" role="alert" hidden></p><button type="submit" class="btn">Calcular volumen</button></div>
+<div class="calc-out" id="results">
+<div class="screen" aria-live="polite"><span class="screen-label" id="main-label">Volumen en litros</span><output class="screen-value" id="main">–</output></div>
+<dl class="receipt"><div class="line"><dt>Metros cúbicos</dt><dd id="m3">–</dd></div><div class="line"><dt>Centímetros cúbicos</dt><dd id="cm3">–</dd></div><div class="line"><dt>En la unidad elegida</dt><dd id="own">–</dd></div><div class="line"><dt>Galones</dt><dd id="gal">–</dd></div></dl>
+</div>
+</form>
+<noscript><p class="note">Activa JavaScript para usar la calculadora.</p></noscript>
+<article class="prose">
+
+<h2>Fórmulas de volumen</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Figura</th><th scope="col">Fórmula</th><th scope="col">Datos necesarios</th></tr></thead><tbody><tr><td>Cubo</td><td>V = a³</td><td>Lado a</td></tr><tr><td>Prisma rectangular</td><td>V = largo × ancho × alto</td><td>Tres medidas</td></tr><tr><td>Cilindro</td><td>V = π × r² × h</td><td>Radio y altura</td></tr><tr><td>Esfera</td><td>V = 4/3 × π × r³</td><td>Radio</td></tr><tr><td>Cono</td><td>V = π × r² × h ÷ 3</td><td>Radio y altura</td></tr><tr><td>Pirámide rectangular</td><td>V = largo × ancho × h ÷ 3</td><td>Base y altura</td></tr></tbody></table></div>
+<p>Si conoces el diámetro en lugar del radio, divídelo entre dos antes de escribirlo.</p>
+<h2>Equivalencias entre unidades de volumen</h2>
+<div class="table-wrap"><table><thead><tr><th scope="col">Unidad</th><th scope="col">Equivale a</th></tr></thead><tbody><tr><td>1 m³</td><td>1.000 litros</td></tr><tr><td>1 litro</td><td>1.000 cm³</td></tr><tr><td>1 cm³</td><td>1 mililitro</td></tr><tr><td>1 ft³</td><td>28,317 litros</td></tr><tr><td>1 galón (EE. UU.)</td><td>3,785 litros</td></tr></tbody></table></div>
+<h2>Ejemplos prácticos</h2>
+<h3>Cuánta agua cabe en una piscina</h3>
+<p>Una piscina rectangular de 8 m × 4 m con 1,5 m de profundidad media tiene 8 × 4 × 1,5 = <strong>48 m³</strong>, es decir, 48.000 litros.</p>
+<h3>Capacidad de un depósito cilíndrico</h3>
+<p>Con 50 cm de radio y 120 cm de altura: π × 50² × 120 ≈ 942.478 cm³, unos <strong>942 litros</strong>.</p>
+<h3>Volumen para una mudanza o un envío</h3>
+<p>Una caja de 60 × 40 × 40 cm ocupa 0,096 m³. Multiplica por el número de cajas para estimar el espacio total.</p>
+<p>Para presupuestar materiales con impuestos, puedes <a href="/calcular-iva/">calcular el IVA</a> del importe. Si planeas mudarte, compara antes <a href="/alquilar-o-comprar/">alquilar o comprar</a>.</p>
+
+
+<section class="faq"><h2>Preguntas frecuentes</h2><details><summary><h3>¿Cómo paso de metros cúbicos a litros?</h3></summary><p>Multiplica los metros cúbicos por 1.000. Por ejemplo, 2,5 m³ son 2.500 litros.</p></details><details><summary><h3>¿Cómo calculo el volumen de una habitación?</h3></summary><p>Multiplica largo por ancho por altura. Una habitación de 4 × 3 × 2,5 m tiene 30 m³.</p></details><details><summary><h3>¿Qué diferencia hay entre volumen y capacidad?</h3></summary><p>El volumen es el espacio que ocupa un cuerpo; la capacidad es lo que cabe dentro de un recipiente. En depósitos usa las medidas interiores.</p></details><details><summary><h3>¿Puedo usar medidas en pulgadas o pies?</h3></summary><p>Sí. Elige la unidad y la calculadora convierte el resultado a litros y metros cúbicos.</p></details><details><summary><h3>¿Cómo calculo una piscina con fondo inclinado?</h3></summary><p>Usa la profundidad media: suma la mínima y la máxima y divide entre dos, si la pendiente es uniforme.</p></details></section>
+
+<p class="meta">Actualizado el <time datetime="2026-12-08">8 de diciembre de 2026</time>. Consulta nuestra <a href="/metodologia/">metodología</a>.</p>
+</article>
+<section class="related"><h2>Calculadoras relacionadas</h2><ul><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/calcular-iva/">Calcular IVA de materiales</a></li><li><a href="/alquilar-o-comprar/">Rent vs buy calculator</a></li></ul></section>
+</div>
+<aside class="side"><nav aria-label="Todas las calculadoras"><h2>Todas las calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/" aria-current=page>Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></nav></aside>
+</div>
+</main>
+<footer><div class="wrap cols">
+<div><h2>Tu Calculadora</h2><p>Calculadoras gratis en español. Resultados orientativos que no sustituyen el consejo de un profesional.</p><p>© 2026 Tu Calculadora</p></div>
+<div><h2>Calculadoras</h2><ul><li><a href="/calculo-irpf-2026/">Cálculo IRPF 2026</a></li><li><a href="/calcular-iva/">Calcular IVA</a></li><li><a href="/calculadora-prestamos/">Préstamos (loan calculator)</a></li><li><a href="/calcular-imc/">Calcular IMC</a></li><li><a href="/alquilar-o-comprar/">Alquilar o comprar (rent vs buy)</a></li><li><a href="/calculo-impuesto-valor-agregado/">Impuesto al valor agregado</a></li><li><a href="/calculadora-volumen/">Volumen (volume calculator)</a></li><li><a href="/calculadora-apuestas/">Apuestas (bet calculator)</a></li></ul></div>
+<div><h2>Información</h2><ul><li><a href="/sobre-nosotros/">Sobre nosotros</a></li><li><a href="/metodologia/">Metodología y fuentes</a></li><li><a href="/contacto/">Contacto</a></li><li><a href="/aviso-legal/">Aviso legal</a></li><li><a href="/politica-de-privacidad/">Política de privacidad</a></li><li><a href="/politica-de-cookies/">Política de cookies</a></li><li><a href="/terminos-de-uso/">Términos de uso</a></li></ul></div>
+</div></footer>
+<script src="/assets/js/site.js?v=c7bd2306" defer></script><script src="/assets/js/core.js?v=c7bd2306" defer></script><script src="/assets/js/ui.js?v=c7bd2306" defer></script><script src="/assets/js/volumen.js?v=c7bd2306" defer></script>
+</body>
+</html>
